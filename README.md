@@ -212,6 +212,7 @@ A curated list of awesome command-line frameworks, toolkits, guides and gizmos. 
 * [dokku](https://github.com/dokku/dokku) - Docker powered mini-Heroku. The smallest PaaS implementation you've ever seen.
 * [forgit](https://github.com/wfxr/forgit) - Utility tool for `git` taking advantage of fuzzy finder fzf.
 * [git-extra-commands](https://github.com/unixorn/git-extra-commands) - Many Git extra utilities. Churn, cut-branch, improved-merge and many more.
+* [openssf-scorecard-supply-chain-mcp](https://github.com/theluckystrike/openssf-scorecard-supply-chain-mcp) - CLI and stdio MCP server for querying OpenSSF Scorecard security risk scores and supply chain checks with no API key.
 * [git-extras](https://github.com/tj/git-extras) - Git utilities -- repo summary, repl, changelog population, author commit percentages and more
 * [git-open](https://github.com/paulirish/git-open) - Type `git open` to open the GitHub page or website for a repository in your browser
 * [git-quick-stats](https://github.com/arzzen/git-quick-stats) - Git quick statistics is a simple and efficient way to access various statistics in git repository.
