@@ -61,8 +61,8 @@ A curated list of awesome command-line frameworks, toolkits, guides and gizmos. 
 
 ## Command-Line Productivity
 
-*Search, bookmarks, multiplexing, and other tools that make your terminal experience more productive.*
-
+*Search, bookmarks, multiplexing, and other tools that make your terminal experience more productive.
+* [easyli](https://github.com/rouhalamin/easyli) - Simplify Linux and network management tasks directly from the terminal.
 * [AdvancedNewFile](https://github.com/tanrax/terminal-AdvancedNewFile) - Fast creation of files and directories in a recursive way. Inspired by the Vim plugin.
 * [ag](https://github.com/ggreer/the_silver_searcher) - Super fast string search through a directory hierarchy
 * [aliases](https://github.com/sebglazebrook/aliases) - Contextual, dynamic, organized aliases for bash
