@@ -337,6 +337,7 @@ A curated list of awesome command-line frameworks, toolkits, guides and gizmos. 
 * [fanyi](https://github.com/afc163/fanyi) - Translate English to Chinese in terminal
 * [gcalcli](https://github.com/insanum/gcalcli) - Google Calendar command line interface
 * [geeknote](https://github.com/VitaliyRodnenko/geeknote) - Command line evernote client
+* [gold-vm-manager](https://github.com/wbw20000/gold-vm-manager) - CLI and app for isolated Linux VMs where AI coding agents run for free on macOS (Apple Silicon) and Windows.
 * [haxor-news](https://github.com/donnemartin/haxor-news) - Browse Hacker News like a haxor
 * [hn-cli](https://github.com/rafaelrinaldi/hn-cli) - Browse Hacker News from the comfort of your Terminal
 * [iponmap](https://github.com/nogizhopaboroda/iponmap) - Draw point on world map using ip address
