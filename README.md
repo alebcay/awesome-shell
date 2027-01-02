@@ -326,6 +326,7 @@ A curated list of awesome command-line frameworks, toolkits, guides and gizmos. 
 *Command line-based applications or command line access to existing services.*
 
 * [ansiweather](https://github.com/fcambus/ansiweather) - Weather in your terminal, with ANSI colors and Unicode symbols
+* [augur](https://github.com/augmentation-ai/Augur) - 205 KB AVX2 local CPU LLM/MoE inference CLI and 320 KB on-CPU LoRA trainer compiled in Pure AugLang with zero Python or GPU dependencies.
 * [awless](https://github.com/wallix/awless) - A powerful, innovative and small surface CLI to manage AWS.
 * [bashblog](https://github.com/cfenollosa/bashblog) - A Bash script that handles blog posting
 * [carbon-now-cli](https://github.com/mixn/carbon-now-cli) - 🎨 Beautiful images of your code — from right inside your terminal.
